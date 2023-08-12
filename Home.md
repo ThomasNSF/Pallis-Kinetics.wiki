@@ -5,7 +5,7 @@ In 2023 we released The Pallis Virtual Tabletop, a complete virtual tabletop for
 
 ## Our Products
 
-### [Pallis Virtual Tabletop](../Pallis-Virtual-Tabletop)
+### [Pallis Virtual Tabletop](Pallis-Virtual-Tabletop)
 In a world where physical gatherings are limited, adventurers unite in a digital realm through the power of a Virtual Tabletop (VTT). As the curtain rises, players and their trusty Game Master step onto a vivid virtual stage. With a dynamic map and grid system at their fingertips, they explore mystical lands and hidden dungeons, their characters represented by tokens that move with each strategic click.
 
 ### Magic Bridge
