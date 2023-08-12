@@ -3,9 +3,13 @@
 ## Welcome
 Pallis Virtual Tabletop (PVTT) is a digital platform for tabletop role-playing games. It provides a virtual tabletop surface, allowing gamemasters to create maps and use miniatures to represent characters, creatures, and other elements in the game. The platform includes a variety of miniatures to choose from or you can create your own. Miniatures can be linked to the table for automatic scaling and movement tracking, making gameplay more immersive and intuitive.
 
-## Release History
+## Release History & Projects
 The current released version of PVTT is 1.2.  
 [See the full release history and notes here.](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/PVTT/ReleaseNotes.md)
+
+- [ ] [Version 1.3](https://github.com/users/ThomasNSF/projects/5)
+- [X] [Version 1.2](https://github.com/users/ThomasNSF/projects/3) (08/23)
+- [X] [Version 1.1](https://github.com/users/ThomasNSF/projects/2) (04/23)
 
 ## Minis
 [Miniatures and rezzable scene items.](PVTT-Minis)
