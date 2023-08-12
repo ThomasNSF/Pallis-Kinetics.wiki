@@ -41,23 +41,23 @@ A status may be toggled on and off from the Status menu.  Setting a status will 
 <summary>Preconfigured Statuses</summary>
 *Preconfigured Statuses*
 
-| Status |
-| --- |
-| Blinded |
-| Charmed |
-| Deafened |
-| Frightened |
-| Grappled |
-| Hidden |
-| Incapacitated |
-| Invisible |
-| Paralyzed |
-| Petrified |
-| Poisoned |
-| Prone |
-| Restrained |
-| Stunned |
-| Unconscious |
+| Status | Icon |
+| --- | --- |
+| Blinded | ![Blinded](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Blinded.png) |
+| Charmed | ![Charmed](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Charmed.png) |
+| Deafened | ![Deafened](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Deafened.png) |
+| Frightened | ![Frightened](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Frightened.png) |
+| Grappled | ![Grappled](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Grapled.png) |
+| Hidden | ![Hidden](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Hidden.png) |
+| Incapacitated | ![Incapacitated](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Incapacitated.png) |
+| Invisible | ![Invisible](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Invisible.png) |
+| Paralyzed | ![Paralyzed](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Paralyzed.png) |
+| Petrified | ![Petrified](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Petrified.png) |
+| Poisoned | ![Poisoned](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Poisoned.png) |
+| Prone | ![Prone](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Prone.png) |
+| Restrained | ![Restrained](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Restrained.png) |
+| Stunned | ![Stunned](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Stunned.png) |
+| Unconscious | ![Unconscious](https://github.com/ThomasNSF/Pallis-Kinetics/blob/main/assets/PVTT/Unconcious.png) |
 </details>
 
 ### Status Markers
